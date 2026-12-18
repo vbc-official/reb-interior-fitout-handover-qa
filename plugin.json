@@ -1,0 +1,17 @@
+{
+  "name": "reb-interior-fitout-handover-qa",
+  "displayName": "Quy trình nghiệm thu thi công hoàn thiện nội thất (Fit-out) và snag list",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/reb-interior-fitout-handover-qa",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quy trình nghiệm thu thi công hoàn thiện nội thất (Fit-out) và snag list - quy trình kiểm soát chất lượng thi công hoàn thiện nội thất (Fit-out) cho văn | AI Skill BĐS & Đấu thầu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill reb-interior-fitout-handover-qa cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho reb-interior-fitout-handover-qa"
+  ]
+}
